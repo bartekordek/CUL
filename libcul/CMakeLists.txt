@@ -122,7 +122,7 @@ set(DEPENDENCIES
     PUBLIC AdditionalDeps
     PUBLIC boost_assert
     PUBLIC boost_core
-    PUBLIC glm
+    PUBLIC glm::glm
     PRIVATE spdlog
     PRIVATE udp-discovery
     PUBLIC zlibstatic

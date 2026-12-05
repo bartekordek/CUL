@@ -145,6 +145,7 @@ function(add_ispc_sources TARGET)
                 -o "${OBJ_FILE}"
                 -h "${HEADER_FILE}"
                 --target=${ISPC_TARGET}
+                --opt=disable-fma
 
             DEPENDS
                 "${ISPC_FILE}"
